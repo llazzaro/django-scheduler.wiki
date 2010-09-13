@@ -23,7 +23,9 @@ As of today (Oct 24), the following things are more or less implemented:
 
  * server-side API
 
-schedule/views contain methods "calendar_by_periods_json", "ajax_edit_occurrence_by_code" and "ajax_edit_event". Occurrences returned by "calendar_by_periods_json" are given a unique id which is then used in the other method to figure out which occurrence it is, and whether it is persisted or not. The API is not yet complete - to allow for editing recurring events, the API has to provide event's start date and end_recurring_period - either by adding it to occurrence info, or by providing additional method for getting event details.
+schedule/views contain methods "calendar_by_periods_json", "ajax_edit_occurrence_by_code" and "ajax_edit_event". Occurrences returned by "calendar_by_periods_json" are given a unique id which is then used in the other method to figure out which occurrence it is, and whether it is persisted or not.
+
+Another view is for getting an event for editing.
 
  * generic JS library
 
