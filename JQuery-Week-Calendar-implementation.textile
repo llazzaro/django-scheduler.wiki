@@ -1,0 +1,20 @@
+h2. Implementation of WeekCal in django-schedule
+
+h3. Stage 1: one-time events only
+
+ * implement server-side methods (views) for processing AJAX CRUD event requests (serving appropriate responses)
+ * implement a view for getting JSON event data
+ * TODOs from /schedule/templates/schedule/weekcalendar.js
+ * make a view serving weekcalendar.js (settings!)
+ * adjust styles to make everything look consistent (one way or the other)
+
+h3. Stage 2: with recurring events
+
+ * implement server-side views
+ * adjust event/occurrence dialogs, implement the logic ("do you want to change: this event... etc")
+
+h2. Code 
+
+I created a development branch "weekcalendar", please pull it, hack and push back to github. You can also pull from other github repos directly, using fork queues is optional and in case of branches can be cumbersone:
+
+ * fork queue seems to show all commits
