@@ -1,4 +1,4 @@
-h2. Implementation of WeekCal in django-schedule
+h2. Things to do
 
 h3. Stage 1: one-time events only
 
@@ -15,6 +15,4 @@ h3. Stage 2: with recurring events
 
 h2. Code 
 
-I created a development branch "weekcalendar", please pull it, hack and push back to github. You can also pull from other github repos directly, using fork queues is optional and in case of branches can be cumbersone:
-
- * fork queue seems to show all commits
+I created a development branch "weekcalendar", please pull it, hack and push back to github. This is a development branch, so stay tuned and pull often, there's no need for pull requests here.
