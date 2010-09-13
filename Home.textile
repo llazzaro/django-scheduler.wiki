@@ -18,9 +18,9 @@ h2. To discuss
 
 Visit/subscribe to "django-schedule discussion group":http://groups.google.com/group/django-schedule/topics
 
-h2. To try it out
+h2. To try it out (stable version)
 
-Download and unpack the source code. Then:
+Download and unpack v1.0. Then:
 
 <pre>
     cd project_sample
@@ -28,4 +28,14 @@ Download and unpack the source code. Then:
     python manage.py syncdb
     python manage.py load_sample_data
     python manage.py runserver
+</pre>
+
+(use admin interface to log in)
+
+h2. To try the new AJAX user interface 
+
+Download and upack v1.1. Then do the same, plus:
+
+<pre>
+    ln -s ../schedule_weekcal
 </pre>
