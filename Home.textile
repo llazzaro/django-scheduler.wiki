@@ -14,6 +14,10 @@ h2. To read more
 
 see "Tony's post":http://thauber.com/blog/post/django-schedule/
 
+h2. To discuss
+
+Visit/subscribe to "django-schedule discussion group":http://groups.google.com/group/django-schedule/topics
+
 h2. To try it out
 
 Download and unpack the source code. Then:
