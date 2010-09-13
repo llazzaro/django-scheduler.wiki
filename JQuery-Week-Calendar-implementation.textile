@@ -4,10 +4,14 @@ h3. Stage 1: one-time events only
 
  * implement server-side methods (views) for processing AJAX CRUD event requests (serving appropriate responses)
  * implement a view for getting JSON event data
+ ** done
  * TODOs from /schedule/templates/schedule/weekcalendar.js
+ ** done geting data and positioning calendar on appropriate week
  * make a view serving weekcalendar.js (settings!)
+ ** done, except drawing settings from settings.py
  * adjust styles to make everything look consistent (one way or the other)
  * upgrade jquery used by django-schedule to the most recent version (follow WeekCal example)
+ ** seems not needed - we already use up-to-date version
 
 h3. Stage 2: with recurring events
 
