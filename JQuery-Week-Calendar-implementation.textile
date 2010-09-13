@@ -7,6 +7,7 @@ h3. Stage 1: one-time events only
  * TODOs from /schedule/templates/schedule/weekcalendar.js
  * make a view serving weekcalendar.js (settings!)
  * adjust styles to make everything look consistent (one way or the other)
+ * upgrade jquery used by django-schedule to the most recent version (follow WeekCal example)
 
 h3. Stage 2: with recurring events
 
