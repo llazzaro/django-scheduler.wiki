@@ -38,3 +38,4 @@ h2. Plans
  * finish weekcalendar
  * implement "FullCalendar":http://arshaw.com/fullcalendar/ as a month view (with no editing) - it looks good and displays multi-day events very nicely
  * (maybe) implement FullCalendar with complete functionality as an alternative UI
+ * (maybe) implement any other front-end - if you have your own beloved front-end, feel free to port it
