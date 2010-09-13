@@ -16,6 +16,6 @@ h3. Stage 2: with recurring events
 
 h2. Code 
 
-I created a development branch "weekcalendar", please pull it, hack and push back to github. This is a development branch, so stay tuned and pull often, there's no need for pull requests here.
+I created a development branch "weekcal", please pull it, hack and push back to github. This is a development branch, so stay tuned and pull often, there's no need for pull requests here.
 
 If you take on a piece of work, please let others know - on the discussion group and/or by signing up on this wiki.
