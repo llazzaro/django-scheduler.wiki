@@ -1,10 +1,10 @@
 There is an on-going work on implementing drag-and-drop AJAX-based user interface, using one or more of available libraries.
 
-h1. Check out the code
+h2. Check out the code
 
 To see how it goes, check out "ajax_ui branch":http://github.com/thauber/django-schedule/tree/ajax_ui
 
-h1. Basic assumptions
+h2. Basic assumptions
 
 Basic assumptions are as follows:
 
@@ -13,4 +13,28 @@ Basic assumptions are as follows:
  * "schedule" should also provide a generic JS library for use by UI implementations
  * "schedule"'s site media should contain all JS libraries required by specific UI implementations
  * "schedule" should also provide views returning JS scripts which require dynamic processing
- * templates for various AJAX clients should be provided as separate apps (e.g. "schedule_weekcal")
+ * templates for various AJAX clients overriding stock templates should be provided as separate apps (e.g. "schedule_weekcal")
+
+This way, developers will be able to port various JS UI libraries to a standard API; the user (meaning a site developer using django-schedule) will choose which UIs he is going to use by configuring TEMPLATE_DIRS in his settings.py.
+
+h2. Implementation status
+
+As of today (Oct 24), the following things are more or less implemented:
+
+ * server-side API
+
+schedule/views contain methods "calendar_by_periods_json", "ajax_edit_occurrence_by_code" and "ajax_edit_event". Occurrences returned by "calendar_by_periods_json" are given a unique id which is then used in the other method to figure out which occurrence it is, and whether it is persisted or not. 
+
+ * generic JS library
+
+The is a view "schedulelibjs" which returns a dynamically generated library which defines methods for formatting dates and some global variables (urls of server-side API etc).
+
+ * specific UI implementation
+
+The "schedule_weekcal" app provides a draft working implementation of "JQuery-weekcalendar":http://www.redredred.com.au/projects/jquery-week-calendar/. The implementation is not finished and requires a lot of cleanup and improvements (see TODO file for details), but it performs the basic tasks.
+
+h2. Plans
+
+ * finish weekcalendar
+ * implement "FullCalendar":http://arshaw.com/fullcalendar/ as a month view (with no editing) - it looks good and displays multi-day events very nicely
+ * (maybe) implement FullCalendar with complete functionality as an alternative UI
