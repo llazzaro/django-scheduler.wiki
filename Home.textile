@@ -1,1 +1,5 @@
 Welcome to the django-schedule wiki!
+
+
+
+question: How can I track issues with django-schedule? getting an error on _prevnext templatetag
