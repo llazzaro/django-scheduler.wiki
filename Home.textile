@@ -1,3 +1,7 @@
+h1. 303 See Other
+
+This branch is not maintained. There is however a couple of active forks of it. Please examine the network graph to see what's going on, and merge for yourself what you like. Or volunteer as an integration branch maintainer.
+
 h1. Django-schedule
 
 A calendaring/scheduling application, featuring:
