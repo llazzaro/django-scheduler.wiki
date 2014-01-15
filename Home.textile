@@ -35,11 +35,3 @@ Download and unpack v1.0. Then:
 </pre>
 
 (use admin interface to log in)
-
-h2. To try the new AJAX user interface 
-
-Download and upack v1.1. Then do the same, plus:
-
-<pre>
-    ln -s ../schedule_weekcal
-</pre>
