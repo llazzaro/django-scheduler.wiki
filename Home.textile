@@ -1,4 +1,4 @@
-This fork was created to give scheduler support for newer django versions, since the original fork is dead.
+Since the original this fork is dead fork was created to give scheduler support for newer django versions and bug fixing.
  
 
 h1. Django-scheduler
