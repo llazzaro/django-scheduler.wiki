@@ -1,8 +1,7 @@
-h1. 303 See Other
+This fork was created to give scheduler support for newer django versions, since the original fork is dead.
+ 
 
-This branch is not maintained. There is however a couple of active forks of it. Please examine the network graph to see what's going on, and merge for yourself what you like. Or volunteer as an integration branch maintainer.
-
-h1. Django-schedule
+h1. Django-scheduler
 
 A calendaring/scheduling application, featuring:
 
