@@ -1,7 +1,6 @@
-!https://raw.githubusercontent.com/llazzaro/django-scheduler-sample/master/scheduler.png(Scheduler)!
- 
-
 h1. Django-scheduler
+
+!https://raw.githubusercontent.com/llazzaro/django-scheduler-sample/master/scheduler.png(Scheduler)!
 
 A calendaring/scheduling application, featuring:
 
