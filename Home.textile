@@ -1,4 +1,4 @@
-Since the original this fork is dead fork was created to give scheduler support for newer django versions and bug fixing.
+!https://raw.githubusercontent.com/llazzaro/django-scheduler-sample/master/scheduler.png(Scheduler)!
  
 
 h1. Django-scheduler
