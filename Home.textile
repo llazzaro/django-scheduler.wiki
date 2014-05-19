@@ -16,16 +16,6 @@ h2. To read more
 
 see "Tony's post":http://thauber.com/blog/post/django-schedule/
 
-h2. To try it out (stable version)
+h2. Hangouts planning
 
-Download and unpack v1.0. Then:
-
-<pre>
-    cd project_sample
-    ln -s ../schedule
-    python manage.py syncdb
-    python manage.py load_sample_data
-    python manage.py runserver
-</pre>
-
-(use admin interface to log in)
+"9 May Hangout":https://github.com/llazzaro/django-scheduler/wiki/9-May-Hangout
