@@ -15,7 +15,8 @@ A calendaring/scheduling application, featuring:
 h2. To read more
 
 see "Tony's post":http://thauber.com/blog/post/django-schedule/
-Website is down: Here is a Google-cache for the page: "Google Cache":http://webcache.googleusercontent.com/search?q=cache:wdnB7mI7tU8J:www.thauber.com/blog/post/django-schedule/+&cd=2&hl=nl&ct=clnk&gl=nl
+Website is down: Here is the archived version of the page: "Web Archive":https://web.archive.org/web/20190302120608/http://thauber.com/blog/post/django-schedule/
+
 h2. Hangouts planning
 
 "9 May Hangout":https://github.com/llazzaro/django-scheduler/wiki/9-May-Hangout
